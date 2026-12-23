@@ -1,0 +1,1565 @@
+{
+    "manifest_version": "1.0.9",
+    "title": "Travel Blog",
+    "page_builder": "elementor",
+    "kit_version": "2.9.7",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/default-kit.png",
+            "source": "templates\/global.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with 2 Columns, Image, Heading and Button",
+            "screenshot": "screenshots\/block-with-2-columns-image-heading-and-button.png",
+            "source": "templates\/block-with-2-columns-image-heading-and-button.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/2-columns-with-image-heading-and-button\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Images Block",
+            "screenshot": "screenshots\/images-block.png",
+            "source": "templates\/images-block.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/images\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.png",
+            "source": "templates\/404-page.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/?elementor_library=404-page",
+            "type": "single",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "elementor_pro_required": "1",
+                "include_in_zip": "1",
+                "elementor_library_type": "single",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Archive: Posts",
+            "screenshot": "screenshots\/archive-posts.png",
+            "source": "templates\/archive-posts.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/?elementor_library=posts-blog",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "elementor_pro_required": "1",
+                "include_in_zip": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Header Template PRO",
+            "screenshot": "screenshots\/header-template-pro.png",
+            "source": "templates\/header-template-pro.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/?elementor_library=header-template-pro",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "elementor_pro_required": "1",
+                "include_in_zip": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Footer Template PRO",
+            "screenshot": "screenshots\/footer-template-pro.png",
+            "source": "templates\/footer-template-pro.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/?elementor_library=footer-template-pro",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "elementor_pro_required": "1",
+                "include_in_zip": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Home PRO",
+            "screenshot": "screenshots\/home-pro.png",
+            "source": "templates\/home-pro.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/home-pro\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with 2 Columns with Videos and Headings",
+            "screenshot": "screenshots\/block-with-2-columns-with-videos-and-headings.png",
+            "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/2-columns-with-images-and-headings\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with 3 Columns with Images and Headings",
+            "screenshot": "screenshots\/block-with-3-columns-with-images-and-headings.png",
+            "source": "templates\/block-with-3-columns-with-images-and-headings.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/3-columns-with-images-and-headings\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with Image with Text and Button",
+            "screenshot": "screenshots\/block-with-image-with-text-and-button.png",
+            "source": "templates\/block-with-image-with-text-and-button.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/image-with-text-and-button\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with Heading with Contact Form",
+            "screenshot": "screenshots\/block-with-heading-with-contact-form.png",
+            "source": "templates\/block-with-heading-with-contact-form.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/heading-with-contact-form-about\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Text with Image Block",
+            "screenshot": "screenshots\/text-with-image-block.png",
+            "source": "templates\/text-with-image-block.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/text-with-image\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Images with Text Block",
+            "screenshot": "screenshots\/images-with-text-block.png",
+            "source": "templates\/images-with-text-block.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/images-with-text-block\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Text Block with Social Icons and Map",
+            "screenshot": "screenshots\/text-block-with-social-icons-and-map.png",
+            "source": "templates\/text-block-with-social-icons-and-map.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/text-with-social-icons-and-map\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Gallery Block",
+            "screenshot": "screenshots\/gallery-block.png",
+            "source": "templates\/gallery-block.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/gallery-block\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with Image with Heading and Contact Form",
+            "screenshot": "screenshots\/block-with-image-with-heading-and-contact-form.png",
+            "source": "templates\/block-with-image-with-heading-and-contact-form.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/image-with-heading-and-contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Two Headings Block",
+            "screenshot": "screenshots\/two-headings-block.png",
+            "source": "templates\/two-headings-block.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/heading-with-image\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with Image with Text and Contact Form",
+            "screenshot": "screenshots\/block-with-image-with-text-and-contact-form.png",
+            "source": "templates\/block-with-image-with-text-and-contact-form.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/image-with-text-and-contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with Image with Text and Button 2",
+            "screenshot": "screenshots\/block-with-image-with-text-and-button-2.png",
+            "source": "templates\/block-with-image-with-text-and-button-2.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/section-2\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contacts Page PRO",
+            "screenshot": "screenshots\/contacts-page-pro.png",
+            "source": "templates\/contacts-page-pro.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/contacts-page-pro\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Block with Video",
+            "screenshot": "screenshots\/block-with-video.png",
+            "source": "templates\/block-with-video.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/section-1\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-features",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About Page Pro",
+            "screenshot": "screenshots\/about-page-pro.png",
+            "source": "templates\/about-page-pro.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/about-page-pro\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-about",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Footer block basic",
+            "screenshot": "screenshots\/footer-block-basic.png",
+            "source": "templates\/footer-block-basic.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/footer-template-basic\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Header block basic",
+            "screenshot": "screenshots\/header-block-basic.png",
+            "source": "templates\/header-block-basic.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/header-template-basic\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Home 2 basic",
+            "screenshot": "screenshots\/home-2-basic.png",
+            "source": "templates\/home-2-basic.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/template-kit\/home-2-basic\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Post PRO",
+            "screenshot": "screenshots\/single-post-pro.png",
+            "source": "templates\/single-post-pro.json",
+            "preview_url": "http:\/\/template-kits.cmsmasters.net\/travel\/?elementor_library=single-post-pro",
+            "type": "single",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "elementor_pro_required": "1",
+                "include_in_zip": "1",
+                "elementor_library_type": "single",
+                "elementor_pro_conditions": [
+                    "include\/singular\/post"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single\" template for Elementor Pro.",
+                    "This template will display on: Posts."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor Pro",
+            "version": "2.8.4",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor",
+            "version": "2.9.7",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Vector-10_b.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Vector-10_b.png",
+            "templates": [
+                {
+                    "source": "templates\/block-with-2-columns-image-heading-and-button.json",
+                    "name": "Block with 2 Columns, Image, Heading and Button"
+                },
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-image-with-heading-and-contact-form.json",
+                    "name": "Block with Image with Heading and Contact Form"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 3561,
+            "dimensions": [
+                491,
+                518
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "traveling-couple.jpg",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/traveling-couple-600x596.jpg",
+            "templates": [
+                {
+                    "source": "templates\/block-with-2-columns-image-heading-and-button.json",
+                    "name": "Block with 2 Columns, Image, Heading and Button"
+                },
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/images-with-text-block.json",
+                    "name": "Images with Text Block"
+                },
+                {
+                    "source": "templates\/block-with-image-with-heading-and-contact-form.json",
+                    "name": "Block with Image with Heading and Contact Form"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 56584,
+            "dimensions": [
+                693,
+                688
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/ru\/traveling-couple-having-a-romantic-moment-P3WKFME"
+        },
+        {
+            "filename": "Vector-9_8.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/Vector-9_8.png",
+            "templates": [
+                {
+                    "source": "templates\/block-with-2-columns-image-heading-and-button.json",
+                    "name": "Block with 2 Columns, Image, Heading and Button"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 2330,
+            "dimensions": [
+                310,
+                330
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "about-5_b.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/about-5_b.png",
+            "templates": [
+                {
+                    "source": "templates\/images-block.json",
+                    "name": "Images Block"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                }
+            ],
+            "filesize": 146,
+            "dimensions": [
+                590,
+                486
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "about-1.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/about-1.png",
+            "templates": [
+                {
+                    "source": "templates\/images-block.json",
+                    "name": "Images Block"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                }
+            ],
+            "filesize": 161078,
+            "dimensions": [
+                475,
+                724
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/3lxrM5yvkcI"
+        },
+        {
+            "filename": "about-6_1.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/about-6_1.png",
+            "templates": [
+                {
+                    "source": "templates\/images-block.json",
+                    "name": "Images Block"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 3199,
+            "dimensions": [
+                452,
+                417
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Mask-Group-3-1.jpg",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/Mask-Group-3-1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/images-block.json",
+                    "name": "Images Block"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                }
+            ],
+            "filesize": 43379,
+            "dimensions": [
+                434,
+                435
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/Nl-SXO4FAHw"
+        },
+        {
+            "filename": "about-7_f.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/about-7_f.png",
+            "templates": [
+                {
+                    "source": "templates\/images-block.json",
+                    "name": "Images Block"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                }
+            ],
+            "filesize": 1336,
+            "dimensions": [
+                153,
+                166
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "cropped-logo_4.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/cropped-logo_4.png",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                },
+                {
+                    "source": "templates\/header-template-pro.json",
+                    "name": "Header Template PRO"
+                },
+                {
+                    "source": "templates\/header-block-basic.json",
+                    "name": "Header block basic"
+                }
+            ],
+            "filesize": 6465,
+            "dimensions": [
+                416,
+                142
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "open-post-4.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/open-post-4.png",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 1915,
+            "dimensions": [
+                338,
+                399
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "open-post-13.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/open-post-13.png",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 1448,
+            "dimensions": [
+                81,
+                76
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Vector-5_3.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Vector-5_3.png",
+            "templates": [
+                {
+                    "source": "templates\/archive-posts.json",
+                    "name": "Archive: Posts"
+                }
+            ],
+            "filesize": 3371,
+            "dimensions": [
+                383,
+                544
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Vector-3_c.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Vector-3_c.png",
+            "templates": [
+                {
+                    "source": "templates\/archive-posts.json",
+                    "name": "Archive: Posts"
+                },
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 4474,
+            "dimensions": [
+                598,
+                544
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Vector-9_8.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Vector-9_8.png",
+            "templates": [
+                {
+                    "source": "templates\/archive-posts.json",
+                    "name": "Archive: Posts"
+                }
+            ],
+            "filesize": 2330,
+            "dimensions": [
+                310,
+                330
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Vector-1_f.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Vector-1_f.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/images-with-text-block.json",
+                    "name": "Images with Text Block"
+                },
+                {
+                    "source": "templates\/block-with-image-with-text-and-contact-form.json",
+                    "name": "Block with Image with Text and Contact Form"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 3846,
+            "dimensions": [
+                598,
+                488
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Vector-2_5.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Vector-2_5.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/images-with-text-block.json",
+                    "name": "Images with Text Block"
+                },
+                {
+                    "source": "templates\/block-with-image-with-heading-and-contact-form.json",
+                    "name": "Block with Image with Heading and Contact Form"
+                },
+                {
+                    "source": "templates\/block-with-image-with-text-and-contact-form.json",
+                    "name": "Block with Image with Text and Contact Form"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 3502,
+            "dimensions": [
+                472,
+                501
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "home-slide.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/home-slide.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-image-with-text-and-button.json",
+                    "name": "Block with Image with Text and Button"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 230557,
+            "dimensions": [
+                590,
+                840
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/ru\/molodaya-zhenshina-s-retro-kamery-na-otkrytom-HKYC9TB"
+        },
+        {
+            "filename": "Rectangle-header_11.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Rectangle-header_11.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-image-with-text-and-button.json",
+                    "name": "Block with Image with Text and Button"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 171,
+            "dimensions": [
+                590,
+                834
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "image-9.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/image-9-600x848.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-3-columns-with-images-and-headings.json",
+                    "name": "Block with 3 Columns with Images and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 331865,
+            "dimensions": [
+                650,
+                919
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/JaNtL4uGvG8"
+        },
+        {
+            "filename": "alex-azabache-A59RzUpx9jA-unsplash-1.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/alex-azabache-A59RzUpx9jA-unsplash-1-600x848.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-3-columns-with-images-and-headings.json",
+                    "name": "Block with 3 Columns with Images and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 206925,
+            "dimensions": [
+                650,
+                919
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/A59RzUpx9jA"
+        },
+        {
+            "filename": "alex-vasey-3lxrM5yvkcI-unsplash-1.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/alex-vasey-3lxrM5yvkcI-unsplash-1-600x848.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-3-columns-with-images-and-headings.json",
+                    "name": "Block with 3 Columns with Images and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 266916,
+            "dimensions": [
+                650,
+                919
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/3lxrM5yvkcI"
+        },
+        {
+            "filename": "image-13-1.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/image-13-1-600x357.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-video.json",
+                    "name": "Block with Video"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 335965,
+            "dimensions": [
+                1072,
+                638
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/0cOAVdr9Arg"
+        },
+        {
+            "filename": "Vector-4_6.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Vector-4_6.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                }
+            ],
+            "filesize": 3529,
+            "dimensions": [
+                472,
+                501
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "beach-boats-coast-1907085-15.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/beach-boats-coast-1907085-15-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+                    "name": "Block with 2 Columns with Videos and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 174594,
+            "dimensions": [
+                650,
+                650
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-1907085"
+        },
+        {
+            "filename": "Vector-6_4.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/Vector-6_4.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+                    "name": "Block with 2 Columns with Videos and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 3171,
+            "dimensions": [
+                452,
+                417
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "traveling-couple-having-an-argument-PBLDKHJ-1.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/traveling-couple-having-an-argument-PBLDKHJ-1-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+                    "name": "Block with 2 Columns with Videos and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 226543,
+            "dimensions": [
+                650,
+                650
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PBLDKHJ"
+        },
+        {
+            "filename": "amy-humphries-BB3x-PH3Ak-unsplash-1.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/amy-humphries-BB3x-PH3Ak-unsplash-1-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+                    "name": "Block with 2 Columns with Videos and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 178107,
+            "dimensions": [
+                650,
+                650
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/BB3x--PH3Ak"
+        },
+        {
+            "filename": "about-6_1d82cbdb426437e907beedf4a6171a50.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/about-6_1d82cbdb426437e907beedf4a6171a50.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+                    "name": "Block with 2 Columns with Videos and Headings"
+                }
+            ],
+            "filesize": 3199,
+            "dimensions": [
+                452,
+                417
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "image-25.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/image-25-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+                    "name": "Block with 2 Columns with Videos and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 281164,
+            "dimensions": [
+                650,
+                650
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/3mpj0feufsQ"
+        },
+        {
+            "filename": "alex-azabache-u6V8eekpN2g-unsplash-2.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/alex-azabache-u6V8eekpN2g-unsplash-2-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+                    "name": "Block with 2 Columns with Videos and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 250449,
+            "dimensions": [
+                650,
+                650
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/u6V8eekpN2g"
+        },
+        {
+            "filename": "young-girl-with-a-backpack-by-the-lake-BX2MHEH-2.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/young-girl-with-a-backpack-by-the-lake-BX2MHEH-2-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/block-with-2-columns-with-videos-and-headings.json",
+                    "name": "Block with 2 Columns with Videos and Headings"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 224426,
+            "dimensions": [
+                650,
+                650
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-BX2MHEH"
+        },
+        {
+            "filename": "samantha-hentosh-MNwyJRGjnFk-unsplash-1.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/samantha-hentosh-MNwyJRGjnFk-unsplash-1-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/gallery-block.json",
+                    "name": "Gallery Block"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 265815,
+            "dimensions": [
+                640,
+                640
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/MNwyJRGjnFk"
+        },
+        {
+            "filename": "image-23.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/image-23-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/gallery-block.json",
+                    "name": "Gallery Block"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 266384,
+            "dimensions": [
+                640,
+                640
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/BcXweAkHFQw"
+        },
+        {
+            "filename": "image-24.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/image-24-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/gallery-block.json",
+                    "name": "Gallery Block"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 143489,
+            "dimensions": [
+                640,
+                640
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/oJofV8dZd_w"
+        },
+        {
+            "filename": "alex-azabache-yBGMn-hp4oQ-unsplash-3.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/alex-azabache-yBGMn-hp4oQ-unsplash-3-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/gallery-block.json",
+                    "name": "Gallery Block"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 143588,
+            "dimensions": [
+                640,
+                640
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/yBGMn-hp4oQ"
+        },
+        {
+            "filename": "alex-azabache-x5KZMQ_RPXc-unsplash-3.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/alex-azabache-x5KZMQ_RPXc-unsplash-3-600x600.png",
+            "templates": [
+                {
+                    "source": "templates\/home-pro.json",
+                    "name": "Home PRO"
+                },
+                {
+                    "source": "templates\/gallery-block.json",
+                    "name": "Gallery Block"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                },
+                {
+                    "source": "templates\/home-2-basic.json",
+                    "name": "Home 2 basic"
+                }
+            ],
+            "filesize": 165596,
+            "dimensions": [
+                640,
+                640
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/x5KZMQ_RPXc"
+        },
+        {
+            "filename": "about-9_9.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/about-9_9.png",
+            "templates": [
+                {
+                    "source": "templates\/block-with-heading-with-contact-form.json",
+                    "name": "Block with Heading with Contact Form"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                }
+            ],
+            "filesize": 3392,
+            "dimensions": [
+                496,
+                521
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "about-8_d.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/about-8_d.png",
+            "templates": [
+                {
+                    "source": "templates\/text-with-image-block.json",
+                    "name": "Text with Image Block"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                }
+            ],
+            "filesize": 146,
+            "dimensions": [
+                590,
+                486
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "about-2.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/about-2.png",
+            "templates": [
+                {
+                    "source": "templates\/text-with-image-block.json",
+                    "name": "Text with Image Block"
+                },
+                {
+                    "source": "templates\/about-page-pro.json",
+                    "name": "About Page Pro"
+                }
+            ],
+            "filesize": 170864,
+            "dimensions": [
+                475,
+                739
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.pexels.com\/photo\/two-boat-docking-on-side-1907085\/"
+        },
+        {
+            "filename": "contact.jpg",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/contact-600x632.jpg",
+            "templates": [
+                {
+                    "source": "templates\/block-with-image-with-text-and-contact-form.json",
+                    "name": "Block with Image with Text and Contact Form"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                }
+            ],
+            "filesize": 74965,
+            "dimensions": [
+                652,
+                687
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/3NCA3tbaE5I"
+        },
+        {
+            "filename": "cantacts-2.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/cantacts-2.png",
+            "templates": [
+                {
+                    "source": "templates\/block-with-image-with-text-and-contact-form.json",
+                    "name": "Block with Image with Text and Contact Form"
+                },
+                {
+                    "source": "templates\/contacts-page-pro.json",
+                    "name": "Contacts Page PRO"
+                }
+            ],
+            "filesize": 2819,
+            "dimensions": [
+                192,
+                183
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "beach-boats-coast-1907085-14.png",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/02\/beach-boats-coast-1907085-14.png",
+            "templates": [
+                {
+                    "source": "templates\/block-with-image-with-text-and-button-2.json",
+                    "name": "Block with Image with Text and Button 2"
+                }
+            ],
+            "filesize": 650482,
+            "dimensions": [
+                590,
+                838
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-1907085"
+        },
+        {
+            "filename": "cmsmasters-icon.jpg",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/cmsmasters-icon.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post-pro.json",
+                    "name": "Single Post PRO"
+                }
+            ],
+            "filesize": 2373,
+            "dimensions": [
+                60,
+                60
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "cmsmasters-icon-80.jpg",
+            "thumbnail_url": "http:\/\/template-kits.cmsmasters.net\/travel\/wp-content\/uploads\/sites\/2\/2020\/03\/cmsmasters-icon-80.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post-pro.json",
+                    "name": "Single Post PRO"
+                }
+            ],
+            "filesize": 2958,
+            "dimensions": [
+                80,
+                80
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}
